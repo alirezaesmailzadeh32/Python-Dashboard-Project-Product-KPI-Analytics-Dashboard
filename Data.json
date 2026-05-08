@@ -1,0 +1,8 @@
+{
+    "daten_verkauf": {"Produkt A": 100, "Produkt B": 150, "Produkt C": 200, "Produkt D": 250, "Produkt E": 180 },
+    "daten_bestand": {"Produkt A": 50, "Produkt B": 75, "Produkt C": 100, "Produkt D": 120, "Produkt E": 80 },
+    "daten_produkt": {"Produkt A": 30, "Produkt B": 40, "Produkt C": 30, "Produkt D": 50, "Produkt E": 40 },
+    "daten_jahresumsatz": {"2019": 500, "2020": 700, "2021": 900, "2022":  1000, "2023": 1200 },
+    "daten_bestand_monat": {"Jan": 90, "Feb": 110, "Mar": 130, "Apr": 150, "May": 160,
+                           "Jun": 170, "Jul": 190, "Aug": 200, "Sep": 210, "Oct": 230, "Nov": 250, "Dec": 260}
+}
